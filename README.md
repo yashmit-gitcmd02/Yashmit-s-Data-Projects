@@ -5,3 +5,5 @@ Objective: Evaluate the base-calling accuracy and sequence quality of raw Next-G
 Data Source: NCBI Sequence Read Archive (SRA). Accession SRR925811 (Saccharomyces cerevisiae whole-genome sequencing).
 
 Tools Used: Linux Command Line (Bash), SRA Toolkit (FASTQC)
+
+Data Analysis using RStudio libraries and packages
